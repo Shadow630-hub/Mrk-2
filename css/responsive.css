@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        display: none;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .hamburger {
+        display: block;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
